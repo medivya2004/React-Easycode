@@ -1,0 +1,19 @@
+.notebook{
+  min-height: 100vh;
+  background: repeating-linear-gradient(
+    white,
+    white 28px,
+    #d3d3d3 29px
+  );
+
+  width:90%;
+  margin: auto;
+}
+
+.gradient-left{
+  background: linear-gradient(to right, #ffffffd6,#ffffff78);
+}
+
+.gradient-right{
+  background: linear-gradient(to left, white,#ffffffd6,#ffffff78);
+}
